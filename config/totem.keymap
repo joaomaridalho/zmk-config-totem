@@ -99,7 +99,7 @@ ZMK_HOLD_TAP(smart_num,
  )
 
 &num_session {
-    continue-list = <DOT>;
+    continue-list = <DOT BSPC>;
 };
 
 ZMK_MACRO(smart_num_clear_shift,
